@@ -1,0 +1,55 @@
+1. Types of RDBMS
+
+RDBMS = Relational Database Management System (manages data in tables with relationships).
+Types include:
+
+MySQL:  Open-source, widely used for web apps.
+
+PostgreSQL:  Open-source, advanced features, strong with complex queries.
+
+Oracle Database:  Enterprise-level, highly secure, widely used in big organizations.
+
+Microsoft SQL Server:  From Microsoft, good for enterprise and .NET apps.
+
+SQLite: Lightweight, file-based, used in mobile/desktop apps.
+
+MariaDB:  Open-source fork of MySQL, with better performance in some cases.
+
+2. ORM Meaning
+
+ORM = Object-Relational Mapping
+It is a technique that allows developers to interact with a database using objects instead of raw SQL queries.
+
+Example: Instead of writing
+
+SELECT * FROM users WHERE id=1;
+
+
+You can write in JavaScript (with an ORM):
+
+User.findById(1);
+
+
+This makes coding faster, cleaner, and less error-prone.
+
+3. Types of ORM (Aside from Mongoose)
+
+Mongoose is a MongoDB ORM/ODM (Object Data Modeling) library for Node.js. 
+
+Other ORMs include:
+
+For SQL Databases:
+
+Sequelize (Node.js)  Works with MySQL, PostgreSQL, SQLite, MariaDB.
+
+TypeORM (Node.js)  Supports MySQL, PostgreSQL, MariaDB, SQLite, SQL Server.
+
+Prisma (Node.js)  Modern ORM with auto-generated queries, supports PostgreSQL, MySQL, SQLite, MongoDB.
+
+Hibernate (Java)  Popular ORM for Java, works with many RDBMS.
+
+Entity Framework (C# / .NET)  ORM for Microsoft SQL Server and others.
+
+Django ORM (Python)  Built into Django, works with PostgreSQL, MySQL, SQLite.
+
+SQLAlchemy (Python)  Powerful ORM for multiple RDBMS.
